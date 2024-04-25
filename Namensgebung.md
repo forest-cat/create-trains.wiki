@@ -5,7 +5,7 @@ Damit Stationen und Züge direkt ihren Besitzern und Zwecken zugeordnet werden k
 ### Trainstations (Zughaltestellen):
 Für Trainstations soll folgendes Format verwendet werden:\
 `<Name>-<Ort>-<Gleis*>`\
-*Oder weitere wichtige Zusatzinformationen\
+*_oder weitere wichtige Zusatzinformationen_\
 \
 Das könnte dann z.B. so aussehen:\
 `Forestcat-Passenger-3` oder `Forestcat-Freight-4`
