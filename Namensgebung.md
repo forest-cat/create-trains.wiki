@@ -8,7 +8,7 @@ Für Trainstations soll folgendes Format verwendet werden:\
 *_oder weitere wichtige Zusatzinformationen_\
 \
 Das könnte dann z.B. so aussehen:\
-`Forestcat-Passenger-3` oder `Forestcat-Freight-4`
+`Forestcat-Passenger-3` oder `Forestcat-Freight-4-Left`
 
 - Trainstations
 - Trains
