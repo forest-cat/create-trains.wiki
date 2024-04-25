@@ -12,7 +12,7 @@ Das könnte dann z.B. so aussehen:\
 
 ### Trains (Züge):
 Für Züge gilt ein anderes Format, denn bei Ihnen ist es am wichtigsten das Besitzer und Zweck erkannt werden können. Es dürfen auch Abkürzungen benutzt werden wenn klar ist worum es sich handelt, z.B. `NE` für `Nether-Express`, daher gilt:\
-`<Besitzername`-<Zweck>-<Nummer*>\
+`<Besitzername>-<Zweck>-<Nummer*>`\
 *_die Nummer ist nur nötig wenn es mehr als einen Zug von der Person mit diesem Zweck gibt_\
 \
 Beispiele für das System wären:\
