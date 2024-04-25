@@ -1,1 +1,1 @@
-Willkommen auf dem WIKI rund um Create Trains. Hier findest du alle Regeln und Angaben die du brauchst um deine Züge, Stationen und Gleise richtig zu setzen damit alles miteinander kompatibel ist!
+Willkommen auf dem [Wiki](https://github.com/forest-cat/create-trains/wiki/Startseite) rund um Create Trains. Hier findest du alle Regeln und Angaben die du brauchst um deine Züge, Stationen und Gleise richtig zu setzen damit alles miteinander kompatibel ist!
