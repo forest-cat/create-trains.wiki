@@ -1,4 +1,5 @@
-**_Dieser Artikel unterliegt noch einigen Änderungen und Anpassungen_**
+**_Dieser Artikel unterliegt noch einigen Änderungen und Anpassungen_\
+beispielsweise ist eine Vorgabe der Güter Anhänger nicht vorgesehen**
 
 
 Güter Anhänger haben eine vorgegebene Länge von insgesamt 9 Blöcken (längere sind geplant), bestehen aus zwei (2) Bogeys und haben insgesamt zwei Interfaces, welche jeweils nach außen zeigend einen Block links und rechts aus der Mitte raus und mit einem Abstand von 17 Blöcken zur Train station platziert werden.
