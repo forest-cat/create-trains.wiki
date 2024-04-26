@@ -1,3 +1,6 @@
+**_Dieser Artikel unterliegt noch einigen Änderungen und anpassungen_**
+
+
 Güter Anhänger haben eine vorgegebene Länge von insgesamt 9 Blöcken (längere sind geplant), bestehen aus zwei (2) Bogeys und haben insgesamt zwei Interfaces, welche jeweils nach außen zeigend einen Block links und rechts aus der Mitte raus und mit einem Abstand von 17 Blöcken zur Train station platziert werden.
 
 Güterbahnhöfe bestehen aus mindestens zwei Gleisen mit einer Mindestlänge von 22 Tracks und entsprechenden Interfaces auf gleicher Höhe im ein bis zwei Block Abstand zum Zug.
