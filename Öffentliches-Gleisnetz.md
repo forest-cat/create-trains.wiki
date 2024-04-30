@@ -4,6 +4,7 @@ Die festgelegten Bedingungen für das öffentliche Gleisnetz und die Bahnhöfe g
 
 ## Gleisnetz
 - Signalabstände
+- Überfahren von roten Signalen
 - Brücken
 - Streckenausbau
 - Tunnelgrößen & Zugvorgaben (länge, breite, höhe, optik)
@@ -11,6 +12,7 @@ Die festgelegten Bedingungen für das öffentliche Gleisnetz und die Bahnhöfe g
 - Höhenunterschiede
 - Claim Rechte
 - Benennung von Zügen und Stationen (wie in privaten Gleisnetzen)
+- Abgestellte Züge und Abstellgleise
 
 
 ## Passagierbahnhöfe
