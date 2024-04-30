@@ -13,7 +13,7 @@ Die festgelegten Bedingungen für das öffentliche Gleisnetz und die Bahnhöfe g
 - Benennung von Zügen und Stationen (wie in privaten Gleisnetzen)
 
 
-## Personenbahnhöfe
+## Passagierbahnhöfe
 - Portable Storage Interfaces für Kohle
 - Zuglängen
 - Anzeigetafeln
