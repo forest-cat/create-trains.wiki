@@ -14,6 +14,10 @@ Die festgelegten Bedingungen für das öffentliche Gleisnetz und die Bahnhöfe g
 - Benennung von Zügen und Stationen (wie in privaten Gleisnetzen)
 - Abgestellte Züge und Abstellgleise
 
+## Züge
+### Züge auf Gleisen
+Manuelle Züge dürfen nicht auf dem öffentlichen Gleisnetz auf der Strecke oder in Stationen stehengelassen werden wenn sie dadurch alle möglichen Durchfahrtsmöglichkeiten blockieren. Automatische Züge sind hiervon ausgenommen, da sie meist nach einer gewissen Zeit weiter fahren ohne Interaktion von einem Spieler. Daher gilt an Bahnhöfen mindestens 2 Gleise pro Richtung als Regelung!
+
 
 ## Passagierbahnhöfe
 - Portable Storage Interfaces für Kohle
