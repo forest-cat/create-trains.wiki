@@ -1,4 +1,4 @@
-> **_Dieser Artikel ist nicht mehr ganz aktuell und die Informationen werden zukünftig bei "Öffentliches Gleisnetz" unter "Güterbahnhof" zu finden sein!_**
+> **_Dieser Artikel ist nicht mehr ganz aktuell und die Informationen werden zukünftig bei ["Öffentliches Gleisnetz" unter "Güterbahnhöfe"](https://github.com/forest-cat/create-trains/wiki/%C3%96ffentliches-Gleisnetz#g%C3%BCterbahnh%C3%B6fe) zu finden sein!_**
 
 
 Güter Anhänger haben eine vorgegebene Länge von insgesamt 9 Blöcken (längere sind geplant), bestehen aus zwei (2) Bogeys und haben insgesamt zwei Interfaces, welche jeweils nach außen zeigend einen Block links und rechts aus der Mitte raus und mit einem Abstand von 17 Blöcken zur Train station platziert werden.
