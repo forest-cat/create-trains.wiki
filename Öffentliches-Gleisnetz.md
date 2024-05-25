@@ -31,7 +31,7 @@ Manuelle Züge dürfen nicht auf dem öffentlichen Gleisnetz auf der Strecke ode
 ### Aufbau
 Güterbahnhöfe müssen aufgrund der Vorgabe dass Interface beim Zug und bei der Station an gleicher Stelle aufeinander treffen, immer gleich gebaut werden damit alle Züge mit allen Bahnhöfen kompatibel sind. Dabei ist es wichtig folgendes zu beachten:
 1. Es gibt 3 Trainstations (Item, Fluid, Energy) Es müssen allerdings nicht alle gebaut werden, z.B. wenn jemand keine Fluids an seinem Güterbahnhof anbietet. Die Abstände müssen allerdings trotzdem eingehalten werden, als wäre die Fluid Trainstation und Interface noch da!
-2. Falls es nur ein bestimmtes Item an dem Bahnhof gibt muss dieses im Name enthalten sein, z.B. `FC-Freight-Accia`. Dadurch ist klar dass es an dieser Station als Item nur Akazienholz gibt.
+2. Falls es nur ein bestimmtes Item an dem Bahnhof gibt muss dieses im Name enthalten sein, z.B. `FC-Freight-Acacia`. Dadurch ist klar dass es an dieser Station als Item nur Akazienholz gibt.
 3. Die Interfaces (Item, Fluid, Energy) müssen 2 Blöcke über dem Boden und 2 Blöcke von der Schienenmitte entfernt sein. Diese und weitere Abstandsmaße können der Grafik (Abb. 2 Frachtbahnhof) entnommen werden.
 4. Ein Güterbahnhof muss mindestens 50m (Blöcke) lang sein, diese Zahl kann sich möglicherweise noch ändern!
 ![Abbildung 2 Frachtbahnhof](https://github.com/forest-cat/create-trains/blob/main/assets/Train-Freight-Information.png?raw=true)
