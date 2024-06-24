@@ -18,6 +18,8 @@ Die festgelegten Bedingungen für das öffentliche Gleisnetz und die Bahnhöfe g
 ### Züge auf Gleisen
 Manuelle Züge dürfen nicht auf dem öffentlichen Gleisnetz auf der Strecke oder in Stationen stehengelassen werden wenn sie dadurch alle möglichen Durchfahrtsmöglichkeiten blockieren. Automatische Züge sind hiervon ausgenommen, da sie meist nach einer gewissen Zeit weiter fahren ohne Interaktion von einem Spieler. Daher gilt an Bahnhöfen mindestens 2 Gleise pro Richtung als Regelung!
 
+Für **Hochgeschwindigkeitszüge** müssen diese entweder mit Fluid (Diesel) oder mit Items (Holzkohle) befüllt werden. Für eine Item-Betankung muss ein Portable Storage Interface im 4 Block Abstand (Ohne Trainstation und Interface eingerechnet) von der Trainstation haben, außerdem muss das Interface 2 Blöcke von der Schiene entfernt und 1 Block Abstand über der Schiene platziert werde. Für das Fuel in Fluid-Form gilt das Gleiche, jedoch steht es nur im 3 Block Abstand (Ohne Trainstation und Interface eingerechnet) von der Trainstation.
+
 
 ## Passagierbahnhöfe
 - Portable Storage Interfaces für Kohle
